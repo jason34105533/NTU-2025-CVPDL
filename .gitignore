@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+*.egg-info/
+
+# Training artifacts
+runs/
+runs_*/
+wandb/
+*.pt
+!yolov8n.pt.placeholder
+
+# Datasets
+datasets/
+*.zip
+
+# OS
+.DS_Store
+
+# Local working files, not for publication.
+chat.txt
+base.txt
+IMG_7632.jpg

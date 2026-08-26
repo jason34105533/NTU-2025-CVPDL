@@ -1,0 +1,14 @@
+# Core
+torch>=2.0
+torchvision>=0.15
+ultralytics>=8.0
+
+# Notebook / results tables
+numpy
+pandas
+matplotlib
+jupyter
+
+# Optional: CUDA-only, enables the fast SKA kernel.
+# Everything runs without it via the PyTorch fallback in lsconv/ska.py.
+# triton>=2.1
